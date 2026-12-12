@@ -1,0 +1,348 @@
+{
+ "products": {
+  "n": {
+   "C": 68519,
+   "H": 33024,
+   "R": 37699,
+   "S": 11628,
+   "W": 439670
+  },
+  "rate": {
+   "C": 0.1169,
+   "H": 0.0477,
+   "R": 0.0378,
+   "S": 0.059,
+   "W": 0.0204
+  },
+  "% of all fraud": {
+   "C": 38.7553,
+   "H": 7.6175,
+   "R": 6.9012,
+   "S": 3.3199,
+   "W": 43.4061
+  }
+ },
+ "seasonal_strength": [
+  {
+   "group": "All",
+   "metric": "volume",
+   "F_seasonal (weekly)": 0.442,
+   "F_trend": 0.82,
+   "ACF lag 7": 0.37,
+   "ACF lag 14": 0.395,
+   "weekly amplitude (max-min of profile)": 1042.64,
+   "amplitude / mean": 0.321,
+   "peak dow": 1,
+   "trough dow": 3
+  },
+  {
+   "group": "All",
+   "metric": "fraud rate",
+   "F_seasonal (weekly)": 0.1,
+   "F_trend": 0.491,
+   "ACF lag 7": -0.076,
+   "ACF lag 14": 0.027,
+   "weekly amplitude (max-min of profile)": 0.006,
+   "amplitude / mean": 0.177,
+   "peak dow": 2,
+   "trough dow": 4
+  },
+  {
+   "group": "C",
+   "metric": "volume",
+   "F_seasonal (weekly)": 0.375,
+   "F_trend": 0.862,
+   "ACF lag 7": 0.445,
+   "ACF lag 14": 0.266,
+   "weekly amplitude (max-min of profile)": 108.08,
+   "amplitude / mean": 0.287,
+   "peak dow": 1,
+   "trough dow": 3
+  },
+  {
+   "group": "C",
+   "metric": "fraud rate",
+   "F_seasonal (weekly)": 0.055,
+   "F_trend": 0.247,
+   "ACF lag 7": 0.106,
+   "ACF lag 14": -0.043,
+   "weekly amplitude (max-min of profile)": 0.026,
+   "amplitude / mean": 0.213,
+   "peak dow": 1,
+   "trough dow": 6
+  },
+  {
+   "group": "H",
+   "metric": "volume",
+   "F_seasonal (weekly)": 0.05,
+   "F_trend": 0.888,
+   "ACF lag 7": 0.069,
+   "ACF lag 14": 0.129,
+   "weekly amplitude (max-min of profile)": 65.218,
+   "amplitude / mean": 0.359,
+   "peak dow": 4,
+   "trough dow": 6
+  },
+  {
+   "group": "H",
+   "metric": "fraud rate",
+   "F_seasonal (weekly)": 0.083,
+   "F_trend": 0.49,
+   "ACF lag 7": 0.048,
+   "ACF lag 14": -0.058,
+   "weekly amplitude (max-min of profile)": 0.052,
+   "amplitude / mean": 0.606,
+   "peak dow": 6,
+   "trough dow": 2
+  },
+  {
+   "group": "R",
+   "metric": "volume",
+   "F_seasonal (weekly)": 0.042,
+   "F_trend": 0.91,
+   "ACF lag 7": -0.069,
+   "ACF lag 14": -0.034,
+   "weekly amplitude (max-min of profile)": 60.686,
+   "amplitude / mean": 0.293,
+   "peak dow": 1,
+   "trough dow": 3
+  },
+  {
+   "group": "R",
+   "metric": "fraud rate",
+   "F_seasonal (weekly)": 0.113,
+   "F_trend": 0.412,
+   "ACF lag 7": 0.035,
+   "ACF lag 14": 0.155,
+   "weekly amplitude (max-min of profile)": 0.042,
+   "amplitude / mean": 0.693,
+   "peak dow": 2,
+   "trough dow": 4
+  },
+  {
+   "group": "S",
+   "metric": "volume",
+   "F_seasonal (weekly)": 0.052,
+   "F_trend": 0.341,
+   "ACF lag 7": 0.356,
+   "ACF lag 14": -0.003,
+   "weekly amplitude (max-min of profile)": 37.874,
+   "amplitude / mean": 0.593,
+   "peak dow": 3,
+   "trough dow": 2
+  },
+  {
+   "group": "S",
+   "metric": "fraud rate",
+   "F_seasonal (weekly)": 0.022,
+   "F_trend": 0.341,
+   "ACF lag 7": 0.022,
+   "ACF lag 14": 0.077,
+   "weekly amplitude (max-min of profile)": 0.023,
+   "amplitude / mean": 0.327,
+   "peak dow": 3,
+   "trough dow": 5
+  },
+  {
+   "group": "W",
+   "metric": "volume",
+   "F_seasonal (weekly)": 0.487,
+   "F_trend": 0.533,
+   "ACF lag 7": 0.462,
+   "ACF lag 14": 0.427,
+   "weekly amplitude (max-min of profile)": 905.777,
+   "amplitude / mean": 0.375,
+   "peak dow": 1,
+   "trough dow": 3
+  },
+  {
+   "group": "W",
+   "metric": "fraud rate",
+   "F_seasonal (weekly)": 0.064,
+   "F_trend": 0.286,
+   "ACF lag 7": -0.099,
+   "ACF lag 14": 0.1,
+   "weekly amplitude (max-min of profile)": 0.003,
+   "amplitude / mean": 0.138,
+   "peak dow": 3,
+   "trough dow": 5
+  }
+ ],
+ "heterogeneity_tests": [
+  {
+   "period": "all days",
+   "variable": "week",
+   "stratified by product": false,
+   "chi2": 918.1638,
+   "df": 25,
+   "p": 0.0,
+   "dispersion chi2/df": 36.7266,
+   "Cramer V": 0.0394,
+   "min rate": 0.0207,
+   "max rate": 0.0507
+  },
+  {
+   "period": "all days",
+   "variable": "week",
+   "stratified by product": true,
+   "chi2": 4108.5272,
+   "df": 125,
+   "p": 0.0,
+   "dispersion chi2/df": 32.8682,
+   "Cramer V": 0.0834,
+   "min rate": 0.0207,
+   "max rate": 0.0507
+  },
+  {
+   "period": "all days",
+   "variable": "dow",
+   "stratified by product": false,
+   "chi2": 68.701,
+   "df": 6,
+   "p": 0.0,
+   "dispersion chi2/df": 11.4502,
+   "Cramer V": 0.0108,
+   "min rate": 0.0315,
+   "max rate": 0.0372
+  },
+  {
+   "period": "all days",
+   "variable": "dow",
+   "stratified by product": true,
+   "chi2": 250.9746,
+   "df": 30,
+   "p": 0.0,
+   "dispersion chi2/df": 8.3658,
+   "Cramer V": 0.0206,
+   "min rate": 0.0315,
+   "max rate": 0.0372
+  },
+  {
+   "period": "all days",
+   "variable": "hour",
+   "stratified by product": false,
+   "chi2": 2269.2546,
+   "df": 23,
+   "p": 0.0,
+   "dispersion chi2/df": 98.6632,
+   "Cramer V": 0.062,
+   "min rate": 0.0229,
+   "max rate": 0.1061
+  },
+  {
+   "period": "all days",
+   "variable": "hour",
+   "stratified by product": true,
+   "chi2": 2187.6018,
+   "df": 115,
+   "p": 0.0,
+   "dispersion chi2/df": 19.0226,
+   "Cramer V": 0.0609,
+   "min rate": 0.0229,
+   "max rate": 0.1061
+  },
+  {
+   "period": "train+val",
+   "variable": "week",
+   "stratified by product": false,
+   "chi2": 849.5344,
+   "df": 20,
+   "p": 0.0,
+   "dispersion chi2/df": 42.4767,
+   "Cramer V": 0.0419,
+   "min rate": 0.0207,
+   "max rate": 0.0507
+  },
+  {
+   "period": "train+val",
+   "variable": "week",
+   "stratified by product": true,
+   "chi2": 3758.1185,
+   "df": 100,
+   "p": 0.0,
+   "dispersion chi2/df": 37.5812,
+   "Cramer V": 0.088,
+   "min rate": 0.0207,
+   "max rate": 0.0507
+  },
+  {
+   "period": "train+val",
+   "variable": "dow",
+   "stratified by product": false,
+   "chi2": 67.3664,
+   "df": 6,
+   "p": 0.0,
+   "dispersion chi2/df": 11.2277,
+   "Cramer V": 0.0118,
+   "min rate": 0.0323,
+   "max rate": 0.0383
+  },
+  {
+   "period": "train+val",
+   "variable": "dow",
+   "stratified by product": true,
+   "chi2": 245.6298,
+   "df": 30,
+   "p": 0.0,
+   "dispersion chi2/df": 8.1877,
+   "Cramer V": 0.0225,
+   "min rate": 0.0323,
+   "max rate": 0.0383
+  },
+  {
+   "period": "train+val",
+   "variable": "hour",
+   "stratified by product": false,
+   "chi2": 2007.3581,
+   "df": 23,
+   "p": 0.0,
+   "dispersion chi2/df": 87.2764,
+   "Cramer V": 0.0643,
+   "min rate": 0.0217,
+   "max rate": 0.1047
+  },
+  {
+   "period": "train+val",
+   "variable": "hour",
+   "stratified by product": true,
+   "chi2": 1974.8878,
+   "df": 113,
+   "p": 0.0,
+   "dispersion chi2/df": 17.4769,
+   "Cramer V": 0.0638,
+   "min rate": 0.0217,
+   "max rate": 0.1047
+  }
+ ],
+ "trend_OR_per_10_weeks": {
+  "All": 1.209,
+  "C": 1.262,
+  "H": 2.481,
+  "R": 2.426,
+  "S": 1.595,
+  "W": 1.1
+ },
+ "holiday_window_days": [
+  1,
+  28
+ ],
+ "dow_days_max_minus_min": {
+  "train": 1,
+  "val": 1,
+  "test": 1
+ },
+ "val_rate_standardized": {
+  "no adjustment": 0.0388,
+  "by product": 0.0414,
+  "by product x dow": 0.0415
+ },
+ "auto_summary": [
+  "Weekly cycle in VOLUME (All): F_S = 0.44, ACF lag 7 = 0.37, amplitude = 32% of mean -> moderate",
+  "Weekly cycle in FRAUD RATE (All): F_S = 0.10, ACF lag 7 = -0.08, amplitude = 18% of mean -> weak",
+  "Fraud rate across dow (train+val): Cramer V = 0.012, dispersion 11.2; within product dispersion 8.2",
+  "Fraud rate across week (train+val): Cramer V = 0.042, dispersion 42.5; within product dispersion 37.6",
+  "Day-of-week balance: each split has every dow position within 1 day(s) of the others -> weekly cycle averages out inside every split",
+  "Val fraud rate: raw 0.0388, standardized to train product mix 0.0414, product x dow 0.0415",
+  "High-volume window at start: days (1, 28)"
+ ]
+}
