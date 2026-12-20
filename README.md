@@ -16,14 +16,14 @@ Traditional fraud models score each transaction as an isolated row. Coordinated 
 ```
 data/raw/          IEEE-CIS CSVs (not committed — see below)
 data/processed/    cached intermediate files (not committed)
-notebooks/         exploration and experiments
+notebooks/         01 EDA, 02 time split, 03 feature sets per model,
+                   04 graph and graph features, 04b check of the module
 src/hgfraud/       reusable code
-  data.py          load & merge transaction + identity tables
-  graph.py         build the heterogeneous graph
-  features.py      extract graph features per transaction
-  model.py         train / evaluate baseline vs. graph-enhanced
-tests/             unit tests
+  graph_features.py  the 23 graph features (card/device graph, past-only,
+                     14-day label lag) as compute_graph_features(df, fit_mask)
+tests/             unit tests for the leakage rules (run: pytest)
 reports/figures/   plots for the write-up
+reports/tables/    tables from the extended EDA
 ```
 
 ## Setup
